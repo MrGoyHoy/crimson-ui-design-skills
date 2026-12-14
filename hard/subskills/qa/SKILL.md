@@ -47,7 +47,7 @@ For TIER 0 local fixes, do not open it unless needed.
 
 ## Read budget
 Start with `../../references/visual-qa.md`.
-Load at most one deeper QA reference unless the task explicitly needs both:
+Load each deeper QA reference that materially affects correctness:
 - accessibility/custom controls/forms/mobile/native a11y → `../../references/accessibility-qa.md`
 - screenshot/cross-browser/cross-platform regression → `../../references/visual-regression.md`
 
@@ -71,3 +71,7 @@ Source code alone cannot prove runtime interaction PASS.
 - accessibility where applicable.
 
 Fix BLOCKER/HIGH issues before decorative polish.
+
+## Acceptance and regression loop
+
+For meaningful implementation load `../../handbook/qa/acceptance-protocol.md`. Build a concrete case matrix from the contract. Check required negative constraints and preserved workflows in addition to visual states. Fix failures, rerun affected and neighboring cases, and report evidence. Mark required unavailable cases BLOCKED rather than PASS. Use `../../handbook/qa/scenario-evals.md` to evaluate the skill itself, not to claim tests were executed.

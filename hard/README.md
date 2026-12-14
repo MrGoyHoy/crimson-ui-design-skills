@@ -39,3 +39,7 @@ A parent skill explains the domain as a whole; its aspect skills go much deeper 
 - `qa` splits into visual hierarchy, interaction states, accessibility, responsive/cross-platform, visual regression, and evidence reporting.
 
 This is deliberately verbose. The nested structure is meant to give an agent a specialized playbook for each important design concern rather than one enormous undifferentiated checklist.
+
+## Evidence-driven design and verification
+
+The root skill now routes substantial changes through the design decision protocol and the acceptance protocol. Explicit exclusions and style exceptions are tracked across the whole affected visual system. Compare real design directions before a systemic redesign, verify source-specific content, and exercise representative UI states before scaling the design. QA requires independent evidence for required cases, correction and regression retesting; blocked verification is not a pass. See the scenario evaluation guide for testing the skill's behavior against its previous revision.

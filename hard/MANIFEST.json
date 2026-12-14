@@ -1,7 +1,7 @@
 {
   "name": "Crimson UI Design MAX",
-  "markdown_files": 202,
-  "files_total": 207,
+  "markdown_files": 205,
+  "files_total": 210,
   "parent_domain_skills": 11,
   "nested_aspect_skills": 66,
   "files": [
@@ -16,6 +16,7 @@
     "handbook/core/component-anatomy.md",
     "handbook/core/content-microcopy.md",
     "handbook/core/data-visualization.md",
+    "handbook/core/design-decision-protocol.md",
     "handbook/core/design-tokens.md",
     "handbook/core/errors-recovery.md",
     "handbook/core/forms-and-validation.md",
@@ -64,6 +65,7 @@
     "handbook/platforms/web-browser.md",
     "handbook/platforms/windows.md",
     "handbook/qa/MASTER-CHECKLIST.md",
+    "handbook/qa/acceptance-protocol.md",
     "handbook/qa/accessibility-audit.md",
     "handbook/qa/data-viz-audit.md",
     "handbook/qa/icon-audit.md",
@@ -72,6 +74,7 @@
     "handbook/qa/performance-audit.md",
     "handbook/qa/platform-audit.md",
     "handbook/qa/responsive-audit.md",
+    "handbook/qa/scenario-evals.md",
     "handbook/qa/theme-audit.md",
     "handbook/qa/visual-audit.md",
     "handbook/stacks/android-compose.md",

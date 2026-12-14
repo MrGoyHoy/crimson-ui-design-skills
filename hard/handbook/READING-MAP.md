@@ -4,7 +4,7 @@ MAX intentionally allows broad context. Read the relevant chain, not random file
 
 ## General redesign
 1. root `SKILL.md`
-2. core workflow/evidence
+2. core workflow/evidence and `core/design-decision-protocol.md`
 3. information architecture
 4. layout/composition
 5. typography
@@ -13,7 +13,7 @@ MAX intentionally allows broad context. Read the relevant chain, not random file
 8. platform guide
 9. matching stack guide
 10. matching product pattern
-11. visual/interaction/accessibility QA
+11. visual/interaction/accessibility QA and `qa/acceptance-protocol.md`
 
 ## Existing app refinement
 1. workflow/evidence
@@ -21,7 +21,7 @@ MAX intentionally allows broad context. Read the relevant chain, not random file
 3. platform + stack
 4. relevant pattern
 5. design-system guide if shared components are involved
-6. QA
+6. QA and `qa/acceptance-protocol.md`
 
 ## Expressive web
 1. visual direction
@@ -44,3 +44,6 @@ MAX intentionally allows broad context. Read the relevant chain, not random file
 4. closest toolkit architecture guide
 5. universal core design rules
 6. runtime verification
+
+## Skill regression evaluation
+Read `qa/scenario-evals.md` when evaluating the instructions themselves. Run representative cases against the prior version and the revised version; do not mistake the scenario list for test results.

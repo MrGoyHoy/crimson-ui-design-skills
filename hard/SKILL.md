@@ -1,6 +1,6 @@
 ---
 name: crimson-ui-design-max
-description: Exhaustive, token-unconstrained UI/UX design and implementation skill for web, desktop, mobile, native, cross-platform, game, embedded, terminal, Electron, Tauri and unfamiliar UI stacks. Use when maximum design depth is preferred over context efficiency.
+description: Deep, evidence-driven UI/UX design, redesign, review, implementation, and runtime verification across web, desktop, mobile, native, cross-platform, games, embedded, terminal, Electron, Tauri, and unfamiliar UI stacks. Use for new interfaces, design systems, screenshot-led revisions, visual-quality improvements, component and workflow design, and diagnosing generic, inconsistent, inaccessible, or broken UI. Prefer thorough analysis of material decisions over token efficiency; preserve existing behavior and explicit visual constraints.
 ---
 
 # Crimson UI Design MAX
@@ -32,6 +32,16 @@ UNDERSTAND PRODUCT
 ```
 
 A beautiful screenshot that breaks workflow is a failure. A technically correct implementation that looks generic, incoherent, or inaccessible is also a failure.
+
+### 0.1 Execution and decision discipline
+
+- Treat MAX as maximum relevant rigor, not maximum output length, file count, ornament, or mandatory reading. For local fixes, inspect only the governing layers and affected states. For cross-cutting redesign, load the relevant domain and aspect guides using `handbook/READING-MAP.md`.
+- Distinguish review, design specification, and implementation. When the user requests implementation, produce working changes instead of stopping at a plan or mockup if the environment permits. Do not claim edits or tests without performing them.
+- Convert explicit user constraints, including rejected motifs, removed components, and style exceptions, into a constraint ledger before selecting a direction. Apply prohibitions across shared components, variants, themes and newly generated assets. Preserve intentional exceptions. Never reintroduce a rejected element under another name.
+- Ground domain-specific visual and content decisions in the supplied product, assets, screenshots and current authoritative sources when needed. Verify the identity, behavior, or meaning of referenced real-world entities, game characters, symbols, and domain controls before representing them. Distinguish verified facts from assumptions; do not invent absent references or claim to have researched them.
+- For new interfaces or substantial redesign, use `handbook/core/design-decision-protocol.md`: compare viable directions, select one with evidence, specify its reusable visual grammar and implement representative states before scaling across screens.
+- For verification, use `handbook/qa/acceptance-protocol.md` and applicable QA references. Match test coverage to risk, test real interactions and inspect rendered output, then fix and retest failures. Never substitute a subjective score for a hard failure.
+
 
 ## Nested subskill architecture
 
@@ -101,6 +111,9 @@ THEME REQUIREMENTS:
 ACCESSIBILITY REQUIREMENTS:
 PERFORMANCE REQUIREMENTS:
 LOCALIZATION REQUIREMENTS:
+EXPLICIT NEGATIVE CONSTRAINTS / EXCEPTIONS:
+REFERENCE ASSETS / VERIFIED FACTS:
+BASELINE BEHAVIOR / REGRESSION RISKS:
 UNKNOWN:
 BLOCKED:
 ```
@@ -175,7 +188,7 @@ Ask:
 
 > Could this exact structure and styling be relabeled for several unrelated products with almost no change?
 
-If yes, strengthen identity through workflow, content model, interaction, domain controls, typography, information structure, media treatment, and real state. Do not solve genericity with random decoration.
+If yes, strengthen identity through workflow, content model, interaction, domain controls, typography, information structure, media treatment, and real state. Do not solve genericity with random decoration. Inspect repeated motifs, nested card grids, arbitrary badges, gratuitous micro-icons, and background effects for functional or compositional purpose. Remove unjustified patterns across the governing system; retain established native conventions and intentionally chosen style elements.
 
 ## 6. Composition hierarchy
 
@@ -477,7 +490,11 @@ After meaningful implementation:
 4. inspect responsive/adaptive states;
 5. verify keyboard/focus or platform input behavior;
 6. run type/lint/tests/build checks;
-7. compare before/after at equivalent state if possible.
+7. compare before/after at equivalent state if possible;
+8. exercise the explicit constraint ledger, negative cases, and must-preserve workflows;
+9. fix failures at their governing layer and repeat the affected checks plus adjacent regression checks.
+
+For substantial changes, record the case matrix, actual observations, artifact paths when available, and unresolved risks using `handbook/qa/acceptance-protocol.md`. Evaluate skill behavior separately using `handbook/qa/scenario-evals.md`; a well-written instruction does not prove improved model behavior.
 
 ## 30. Evidence vocabulary
 
@@ -496,7 +513,7 @@ Unrun is not PASS. Static code cannot prove runtime interaction PASS.
 
 ## 31. Stop rule
 
-Stop when acceptance criteria are met, must-preserve behavior remains correct, high-impact issues are resolved, verification passes or is honestly BLOCKED, and further work would mostly add churn.
+Stop successfully only when required acceptance cases pass, must-preserve behavior remains correct, high-impact issues are resolved, and further work would mostly add churn. If required verification is unavailable, stop with an explicitly incomplete or blocked result, describe the evidence gap, and do not label the outcome fully verified. Keep optional polish separate from functional or accessibility failures.
 
 ## 32. Recommended reading in MAX mode
 
